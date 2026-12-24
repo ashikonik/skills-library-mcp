@@ -1,18 +1,18 @@
 {
  "add a skill to the library": {
-  "filtered_out": 27,
+  "filtered_out": 28,
   "ids": [
    "skill:skill-library-adder",
    "skill:skill-creator-plus",
    "skill:figma-generate-library"
   ],
-  "note": "Showing 3 of 30 matches; 27 were below the relevance floor.",
+  "note": "Showing 3 of 31 matches; 28 were below the relevance floor.",
   "scores": [
-   62.0802,
-   32.354,
-   15.9684
+   61.9218,
+   32.3569,
+   15.8221
   ],
-  "total": 30,
+  "total": 31,
   "truncated": false
  },
  "add authentication to an api": {
@@ -31,16 +31,16 @@
   ],
   "note": "Showing 10 of 15 matches. Refine the query to narrow it down.",
   "scores": [
-   12.767,
-   11.2058,
-   9.3147,
-   7.6042,
-   7.6042,
-   7.0938,
-   7.0938,
-   6.3542,
-   6.3542,
-   6.3542
+   12.7709,
+   11.2095,
+   9.3172,
+   7.6058,
+   7.6058,
+   7.0955,
+   7.0955,
+   6.3558,
+   6.3558,
+   6.3558
   ],
   "total": 15,
   "truncated": true
@@ -56,11 +56,11 @@
   ],
   "note": "Showing 5 of 26 matches; 21 were below the relevance floor.",
   "scores": [
-   44.3915,
-   18.3299,
-   11.9299,
-   11.8403,
-   11.3595
+   44.3978,
+   18.3173,
+   11.9173,
+   11.8441,
+   11.3131
   ],
   "total": 26,
   "truncated": false
@@ -73,8 +73,8 @@
   ],
   "note": "Showing 2 of 13 matches; 11 were below the relevance floor.",
   "scores": [
-   50.3915,
-   15.2837
+   50.3978,
+   15.2868
   ],
   "total": 13,
   "truncated": false
@@ -95,16 +95,16 @@
   ],
   "note": "Showing 10 of 28 matches. Refine the query to narrow it down.",
   "scores": [
-   34.2407,
-   21.8677,
-   21.5889,
-   20.5078,
-   17.2261,
-   17.2072,
-   14.9479,
-   14.9144,
-   14.9144,
-   14.9144
+   34.2432,
+   21.871,
+   21.5919,
+   20.511,
+   17.2279,
+   17.2088,
+   14.9521,
+   14.9192,
+   14.9192,
+   14.9192
   ],
   "total": 45,
   "truncated": true
@@ -120,11 +120,11 @@
   ],
   "note": "",
   "scores": [
-   9.5687,
-   8.7855,
-   8.7855,
-   8.5355,
-   8.5355
+   9.5705,
+   8.7872,
+   8.7872,
+   8.5372,
+   8.5372
   ],
   "total": 5,
   "truncated": false
@@ -136,25 +136,23 @@
   ],
   "note": "",
   "scores": [
-   14.0828
+   14.0846
   ],
   "total": 1,
   "truncated": false
  },
  "backend api framework": {
-  "filtered_out": 24,
+  "filtered_out": 25,
   "ids": [
    "skill:api-design",
    "skill:backend-patterns",
-   "skill:api-connector-builder",
-   "skill:coding-standards"
+   "skill:api-connector-builder"
   ],
-  "note": "Showing 4 of 28 matches; 24 were below the relevance floor.",
+  "note": "Showing 3 of 28 matches; 25 were below the relevance floor.",
   "scores": [
-   33.8837,
-   19.3484,
-   15.2837,
-   8.5004
+   33.8868,
+   19.3526,
+   15.2868
   ],
   "total": 28,
   "truncated": false
@@ -175,16 +173,16 @@
   ],
   "note": "Showing 10 of 11 matches. Refine the query to narrow it down.",
   "scores": [
-   43.1905,
-   19.2313,
-   17.9553,
-   17.9553,
-   17.9553,
-   17.9553,
-   17.9553,
-   17.9553,
-   17.9553,
-   16.643
+   43.1839,
+   19.2206,
+   17.9596,
+   17.9596,
+   17.9596,
+   17.9596,
+   17.9596,
+   17.9596,
+   17.9596,
+   16.6397
   ],
   "total": 24,
   "truncated": true
@@ -205,16 +203,16 @@
   ],
   "note": "Showing 10 of 23 matches. Refine the query to narrow it down.",
   "scores": [
-   28.6855,
-   19.1984,
-   19.1984,
-   16.991,
-   13.5771,
-   13.5771,
-   13.5771,
-   13.5771,
-   13.5771,
-   13.5771
+   28.6629,
+   19.2027,
+   19.2027,
+   16.995,
+   13.5511,
+   13.5511,
+   13.5511,
+   13.5511,
+   13.5511,
+   13.5511
   ],
   "total": 42,
   "truncated": true
@@ -227,38 +225,38 @@
   ],
   "note": "",
   "scores": [
-   51.054,
-   17.2081
+   51.061,
+   17.2107
   ],
   "total": 2,
   "truncated": false
  },
  "ci cd pipeline automation": {
-  "filtered_out": 4,
+  "filtered_out": 5,
   "ids": [
    "skill:deployments-cicd",
    "skill:expo-cicd-workflows",
-   "skill:circleci-config",
    "agent:deployment-expert",
+   "skill:circleci-config",
    "skill:circleci-cli",
    "skill:github-ops",
    "skill:render-cli",
    "skill:circleci-builds",
    "skill:deployment-patterns"
   ],
-  "note": "Showing 9 of 13 matches; 4 were below the relevance floor.",
+  "note": "Showing 9 of 14 matches; 5 were below the relevance floor.",
   "scores": [
-   40.8058,
-   32.0799,
-   24.3071,
-   24.2355,
-   14.3071,
-   13.4956,
-   13.4956,
-   12.8661,
-   12.7355
+   40.6594,
+   31.9169,
+   24.1484,
+   24.1308,
+   14.1308,
+   13.4385,
+   13.4385,
+   12.7014,
+   12.6484
   ],
-  "total": 13,
+  "total": 14,
   "truncated": false
  },
  "code refactoring large codebase": {
@@ -278,15 +276,15 @@
   "note": "Showing 10 of 22 matches. Refine the query to narrow it down.",
   "scores": [
    25.25,
-   21.054,
-   18.9123,
-   17.129,
-   12.4914,
-   10.8498,
-   10.8498,
-   10.5285,
-   10.3485,
-   9.8859
+   21.0593,
+   18.9169,
+   17.1335,
+   12.4954,
+   10.853,
+   10.853,
+   10.5303,
+   10.3509,
+   9.8887
   ],
   "total": 32,
   "truncated": true
@@ -307,16 +305,16 @@
   ],
   "note": "Showing 10 of 15 matches. Refine the query to narrow it down.",
   "scores": [
-   41.8001,
-   29.225,
-   28.4064,
-   25.7635,
-   25.7635,
-   25.7635,
-   22.4125,
-   20.8226,
-   16.6453,
-   14.6585
+   41.8051,
+   29.2322,
+   28.4121,
+   25.7699,
+   25.7699,
+   25.7699,
+   22.4189,
+   20.8274,
+   16.6495,
+   14.6627
   ],
   "total": 64,
   "truncated": true
@@ -337,16 +335,16 @@
   ],
   "note": "Showing 10 of 32 matches. Refine the query to narrow it down.",
   "scores": [
-   25.7635,
-   25.7635,
-   25.7635,
-   25.7635,
-   20.8226,
-   14.9449,
-   13.3386,
-   13.3386,
-   10.6398,
-   9.5201
+   25.7699,
+   25.7699,
+   25.7699,
+   25.7699,
+   20.8274,
+   14.9497,
+   13.3427,
+   13.3427,
+   10.6426,
+   9.5226
   ],
   "total": 50,
   "truncated": true
@@ -358,7 +356,7 @@
   ],
   "note": "",
   "scores": [
-   70.9298
+   70.9385
   ],
   "total": 1,
   "truncated": false
@@ -374,11 +372,11 @@
   ],
   "note": "",
   "scores": [
-   30.1174,
-   13.8056,
-   12.131,
-   8.3413,
-   8.0913
+   30.1223,
+   13.8077,
+   12.1327,
+   8.3427,
+   8.0927
   ],
   "total": 5,
   "truncated": false
@@ -399,22 +397,22 @@
   ],
   "note": "Showing 10 of 59 matches; 49 were below the relevance floor.",
   "scores": [
-   37.8933,
-   29.996,
-   26.4307,
-   22.8933,
-   22.8933,
-   20.9696,
-   17.0394,
-   12.8933,
-   10.4696,
-   9.7777
+   37.8979,
+   30.0033,
+   26.4336,
+   22.8979,
+   22.8979,
+   20.9734,
+   17.041,
+   12.8979,
+   10.4734,
+   9.7815
   ],
   "total": 59,
   "truncated": false
  },
  "data database pipeline": {
-  "filtered_out": 16,
+  "filtered_out": 17,
   "ids": [
    "skill:data-visualization",
    "skill:data-scraper-agent",
@@ -429,18 +427,18 @@
   ],
   "note": "Showing 10 of 14 matches. Refine the query to narrow it down.",
   "scores": [
-   34.5036,
-   34.5036,
-   31.3585,
-   22.9688,
-   21.87,
-   19.9941,
-   19.5036,
-   18.4941,
-   17.1374,
-   15.9036
+   34.4759,
+   34.4759,
+   31.3524,
+   22.8641,
+   21.8561,
+   19.9871,
+   19.4759,
+   18.4871,
+   17.1227,
+   15.8759
   ],
-  "total": 30,
+  "total": 31,
   "truncated": true
  },
  "data visualization charts": {
@@ -459,16 +457,16 @@
   ],
   "note": "Showing 10 of 14 matches. Refine the query to narrow it down.",
   "scores": [
-   57.631,
-   43.4447,
-   37.0447,
-   33.631,
-   33.631,
-   32.631,
-   30.9183,
-   23.2043,
-   22.5411,
-   22.2043
+   57.6068,
+   43.4213,
+   37.0213,
+   33.6068,
+   33.6068,
+   32.6068,
+   30.8937,
+   23.2013,
+   22.5454,
+   22.2013
   ],
   "total": 17,
   "truncated": true
@@ -488,15 +486,15 @@
   ],
   "note": "Showing 9 of 16 matches; 7 were below the relevance floor.",
   "scores": [
-   36.6837,
-   24.1313,
-   15.9302,
-   13.5788,
-   13.5788,
-   12.6837,
-   11.6837,
-   10.6186,
-   10.0963
+   36.6863,
+   24.1365,
+   15.9336,
+   13.5819,
+   13.5819,
+   12.6863,
+   11.6863,
+   10.6194,
+   10.0985
   ],
   "total": 16,
   "truncated": false
@@ -508,7 +506,7 @@
   ],
   "note": "Showing 1 of 10 matches; 9 were below the relevance floor.",
   "scores": [
-   62.8863
+   62.8059
   ],
   "total": 10,
   "truncated": false
@@ -523,10 +521,10 @@
   ],
   "note": "Showing 4 of 10 matches; 6 were below the relevance floor.",
   "scores": [
-   28.3622,
-   17.8956,
-   9.9825,
-   7.2456
+   28.3631,
+   17.8998,
+   9.9842,
+   7.2473
   ],
   "total": 10,
   "truncated": false
@@ -539,8 +537,8 @@
   ],
   "note": "",
   "scores": [
-   10.9675,
-   8.4835
+   10.9696,
+   8.4852
   ],
   "total": 2,
   "truncated": false
@@ -554,9 +552,9 @@
   ],
   "note": "",
   "scores": [
-   27.3652,
-   27.3652,
-   19.3155
+   27.3696,
+   27.3696,
+   19.3198
   ],
   "total": 3,
   "truncated": false
@@ -569,8 +567,8 @@
   ],
   "note": "Showing 2 of 16 matches; 14 were below the relevance floor.",
   "scores": [
-   59.6178,
-   19.1089
+   59.6238,
+   19.1124
   ],
   "total": 16,
   "truncated": false
@@ -589,14 +587,14 @@
   ],
   "note": "Showing 8 of 24 matches; 16 were below the relevance floor.",
   "scores": [
-   34.8291,
+   34.8323,
    25.25,
-   21.7419,
-   20.7314,
-   13.5782,
-   11.3291,
-   11.3291,
-   9.1073
+   21.7454,
+   20.7349,
+   13.5803,
+   11.3323,
+   11.3323,
+   9.1081
   ],
   "total": 24,
   "truncated": false
@@ -618,15 +616,15 @@
   "note": "Showing 10 of 13 matches. Refine the query to narrow it down.",
   "scores": [
    25.25,
-   23.5452,
-   20.4029,
-   19.9118,
-   19.9118,
-   19.6341,
-   19.6341,
-   19.4118,
-   14.6165,
-   11.337
+   23.5192,
+   20.4064,
+   19.885,
+   19.885,
+   19.6383,
+   19.6383,
+   19.385,
+   14.6014,
+   11.332
   ],
   "total": 17,
   "truncated": true
@@ -639,8 +637,8 @@
   ],
   "note": "Showing 2 of 13 matches; 11 were below the relevance floor.",
   "scores": [
-   42.7751,
-   39.6611
+   42.7812,
+   39.6645
   ],
   "total": 13,
   "truncated": false
@@ -661,16 +659,16 @@
   ],
   "note": "Showing 10 of 11 matches. Refine the query to narrow it down.",
   "scores": [
-   25.1274,
-   24.1456,
-   23.1525,
-   19.9525,
-   19.9525,
-   19.9525,
-   19.9525,
-   15.6706,
-   15.5274,
-   11.3887
+   25.1309,
+   24.1515,
+   23.1567,
+   19.9567,
+   19.9567,
+   19.9567,
+   19.9567,
+   15.674,
+   15.5309,
+   11.3913
   ],
   "total": 12,
   "truncated": true
@@ -691,16 +689,16 @@
   ],
   "note": "Showing 10 of 11 matches. Refine the query to narrow it down.",
   "scores": [
-   27.0488,
-   20.1185,
-   16.6807,
-   12.361,
-   11.6363,
-   9.0302,
-   8.9977,
-   7.7947,
-   6.7622,
-   6.7622
+   27.0555,
+   20.1219,
+   16.6849,
+   12.364,
+   11.6392,
+   9.032,
+   8.9994,
+   7.7964,
+   6.7639,
+   6.7639
   ],
   "total": 17,
   "truncated": true
@@ -729,8 +727,8 @@
   ],
   "note": "Showing 2 of 8 matches; 6 were below the relevance floor.",
   "scores": [
-   62.9578,
-   17.6894
+   62.9353,
+   17.5811
   ],
   "total": 8,
   "truncated": false
@@ -745,10 +743,10 @@
   ],
   "note": "Showing 4 of 5 matches; 1 were below the relevance floor.",
   "scores": [
-   48.4766,
-   27.1274,
-   22.131,
-   14.5319
+   48.4809,
+   27.1309,
+   22.1327,
+   14.5327
   ],
   "total": 5,
   "truncated": false
@@ -769,15 +767,15 @@
   ],
   "note": "Showing 10 of 13 matches. Refine the query to narrow it down.",
   "scores": [
-   28.2725,
-   22.3774,
-   19.4901,
-   19.3441,
-   18.3441,
-   14.0901,
-   8.7765,
-   8.7411,
-   8.4946,
+   28.2522,
+   22.2976,
+   19.4089,
+   19.2638,
+   18.2638,
+   14.0089,
+   8.7571,
+   8.7217,
+   8.4752,
    8.25
   ],
   "total": 15,
@@ -791,8 +789,8 @@
   ],
   "note": "",
   "scores": [
-   7.8491,
-   6.5991
+   7.85,
+   6.6
   ],
   "total": 2,
   "truncated": false
@@ -812,7 +810,7 @@
   ],
   "note": "",
   "scores": [
-   9.7515
+   9.7529
   ],
   "total": 1,
   "truncated": false
@@ -825,8 +823,8 @@
   ],
   "note": "Showing 2 of 3 matches; 1 were below the relevance floor.",
   "scores": [
-   33.3966,
-   15.0609
+   33.4001,
+   15.0632
   ],
   "total": 3,
   "truncated": false
@@ -847,16 +845,16 @@
   ],
   "note": "",
   "scores": [
-   18.8657,
-   17.3657,
-   12.619,
-   12.619,
-   12.5145,
-   11.2683,
-   7.9668,
-   7.8623,
-   6.7205,
-   6.2136
+   18.8691,
+   17.3691,
+   12.6216,
+   12.6216,
+   12.5171,
+   11.2705,
+   7.9685,
+   7.864,
+   6.7219,
+   6.215
   ],
   "total": 10,
   "truncated": false
@@ -868,25 +866,25 @@
   ],
   "note": "",
   "scores": [
-   57.9438
+   57.9508
   ],
   "total": 1,
   "truncated": false
  },
  "mcp-server-patterns": {
-  "filtered_out": 32,
+  "filtered_out": 33,
   "ids": [
    "skill:mcp-server-patterns",
    "skill:build-mcp-server",
    "skill:building-mcp-server-on-cloudflare"
   ],
-  "note": "Showing 3 of 35 matches; 32 were below the relevance floor.",
+  "note": "Showing 3 of 36 matches; 33 were below the relevance floor.",
   "scores": [
-   67.8337,
-   41.2548,
-   41.2548
+   67.7796,
+   41.1987,
+   41.1987
   ],
-  "total": 35,
+  "total": 36,
   "truncated": false
  },
  "migrate to a new framework": {
@@ -905,16 +903,16 @@
   ],
   "note": "Showing 10 of 11 matches. Refine the query to narrow it down.",
   "scores": [
-   18.6089,
-   18.6089,
-   6.1522,
-   4.9022,
-   4.9022,
-   4.9022,
-   4.9022,
-   4.6522,
-   4.6522,
-   4.6522
+   18.6124,
+   18.6124,
+   6.1531,
+   4.9031,
+   4.9031,
+   4.9031,
+   4.9031,
+   4.6531,
+   4.6531,
+   4.6531
   ],
   "total": 13,
   "truncated": true
@@ -931,12 +929,12 @@
   ],
   "note": "",
   "scores": [
-   7.2721,
-   7.0414,
-   5.7721,
-   5.7721,
-   5.7721,
-   5.7721
+   7.2737,
+   7.0423,
+   5.7737,
+   5.7737,
+   5.7737,
+   5.7737
   ],
   "total": 6,
   "truncated": false
@@ -968,7 +966,7 @@
   ],
   "note": "",
   "scores": [
-   19.494
+   19.4975
   ],
   "total": 1,
   "truncated": false
@@ -980,7 +978,7 @@
   ],
   "note": "Showing 1 of 3 matches; 2 were below the relevance floor.",
   "scores": [
-   46.6504
+   46.6565
   ],
   "total": 3,
   "truncated": false
@@ -1001,16 +999,16 @@
   ],
   "note": "Showing 10 of 12 matches. Refine the query to narrow it down.",
   "scores": [
-   40.5016,
-   23.6169,
-   16.0445,
-   16.0445,
-   16.0445,
-   16.0445,
-   16.0445,
-   16.0445,
-   16.0445,
-   16.0445
+   40.5093,
+   23.6235,
+   16.0487,
+   16.0487,
+   16.0487,
+   16.0487,
+   16.0487,
+   16.0487,
+   16.0487,
+   16.0487
   ],
   "total": 20,
   "truncated": true
@@ -1039,16 +1037,16 @@
   ],
   "note": "Showing 10 of 16 matches. Refine the query to narrow it down.",
   "scores": [
-   27.2653,
-   20.9466,
-   18.8527,
-   18.8527,
-   18.5581,
-   18.5581,
-   18.0581,
-   16.5919,
-   12.9753,
-   12.9753
+   27.2727,
+   20.9516,
+   18.8574,
+   18.8574,
+   18.5624,
+   18.5624,
+   18.0624,
+   16.5961,
+   12.9793,
+   12.9793
   ],
   "total": 21,
   "truncated": true
@@ -1063,10 +1061,10 @@
   ],
   "note": "",
   "scores": [
-   29.4269,
-   27.6334,
-   10.5366,
-   7.832
+   29.4318,
+   27.6379,
+   10.5384,
+   7.8334
   ],
   "total": 4,
   "truncated": false
@@ -1086,15 +1084,15 @@
   ],
   "note": "Showing 9 of 15 matches; 6 were below the relevance floor.",
   "scores": [
-   22.5139,
-   22.0139,
-   19.3896,
-   11.0771,
-   8.6097,
-   8.3954,
-   6.7938,
-   6.7938,
-   6.4329
+   22.5182,
+   22.0182,
+   19.3935,
+   11.0803,
+   8.6113,
+   8.3978,
+   6.7955,
+   6.7955,
+   6.4342
   ],
   "total": 15,
   "truncated": false
@@ -1107,8 +1105,8 @@
   ],
   "note": "Showing 2 of 6 matches; 4 were below the relevance floor.",
   "scores": [
-   44.498,
-   38.9389
+   44.5054,
+   38.9457
   ],
   "total": 6,
   "truncated": false
@@ -1126,13 +1124,13 @@
   ],
   "note": "Showing 7 of 31 matches; 24 were below the relevance floor.",
   "scores": [
-   37.9459,
-   24.244,
-   15.2837,
-   12.9459,
-   12.9459,
-   9.8498,
-   9.8498
+   37.9498,
+   24.2502,
+   15.2868,
+   12.9498,
+   12.9498,
+   9.852,
+   9.852
   ],
   "total": 31,
   "truncated": false
@@ -1153,16 +1151,16 @@
   ],
   "note": "Showing 10 of 18 matches. Refine the query to narrow it down.",
   "scores": [
-   44.7635,
-   26.535,
-   24.9449,
-   22.4553,
-   19.7635,
-   19.7635,
-   16.9248,
-   16.9248,
-   16.0305,
-   15.604
+   44.7699,
+   26.5354,
+   24.9497,
+   22.4625,
+   19.7699,
+   19.7699,
+   16.9272,
+   16.9272,
+   16.0354,
+   15.606
   ],
   "total": 104,
   "truncated": true
@@ -1183,16 +1181,16 @@
   ],
   "note": "Showing 10 of 23 matches. Refine the query to narrow it down.",
   "scores": [
-   26.3874,
-   25.6284,
-   22.3462,
-   17.6473,
-   15.3842,
-   15.3842,
-   14.7888,
-   14.1944,
-   14.1944,
-   13.7705
+   26.3304,
+   25.617,
+   22.2889,
+   17.5887,
+   15.3253,
+   15.3253,
+   14.7302,
+   14.1828,
+   14.1828,
+   13.7579
   ],
   "total": 28,
   "truncated": true
@@ -1213,16 +1211,16 @@
   ],
   "note": "Showing 10 of 18 matches. Refine the query to narrow it down.",
   "scores": [
-   26.3874,
-   16.6885,
-   14.7888,
-   14.1944,
-   14.1944,
-   11.4955,
-   10.3758,
-   10.3758,
-   10.3758,
-   8.6963
+   26.3304,
+   16.6302,
+   14.7302,
+   14.1828,
+   14.1828,
+   11.4827,
+   10.3627,
+   10.3627,
+   10.3627,
+   8.6826
   ],
   "total": 23,
   "truncated": true
@@ -1234,21 +1232,23 @@
    "skill:continuous-agent-loop",
    "skill:continuous-learning-v2",
    "skill:mcp-integration",
+   "skill:verification-planner",
    "skill:twilio-debugging-observability",
    "skill:twilio-marketing-promotions-advisor",
    "skill:autonomous-agent-harness"
   ],
   "note": "",
   "scores": [
-   22.631,
-   22.631,
-   16.9732,
-   15.3755,
-   6.2369,
-   6.2369,
-   5.6577
+   22.6344,
+   22.6344,
+   16.9758,
+   15.2941,
+   6.4527,
+   6.2027,
+   6.2027,
+   5.6586
   ],
-  "total": 7,
+  "total": 8,
   "truncated": false
  },
  "ship a release": {
@@ -1267,8 +1267,8 @@
   ],
   "note": "Showing 2 of 8 matches; 6 were below the relevance floor.",
   "scores": [
-   86.1533,
-   34.8291
+   86.1646,
+   34.8323
   ],
   "total": 8,
   "truncated": false
@@ -1288,15 +1288,15 @@
   ],
   "note": "Showing 9 of 15 matches; 6 were below the relevance floor.",
   "scores": [
-   28.3299,
-   20.1185,
-   17.6547,
-   13.741,
-   13.241,
-   13.241,
-   13.241,
-   13.241,
-   8.9433
+   28.335,
+   20.1219,
+   17.6581,
+   13.7436,
+   13.2436,
+   13.2436,
+   13.2436,
+   13.2436,
+   8.945
   ],
   "total": 15,
   "truncated": false
@@ -1308,7 +1308,7 @@
   ],
   "note": "",
   "scores": [
-   6.4914
+   6.4928
   ],
   "total": 1,
   "truncated": false
@@ -1324,11 +1324,11 @@
   ],
   "note": "",
   "scores": [
-   21.2465,
-   18.3088,
-   18.3088,
-   8.6787,
-   7.7983
+   21.0133,
+   18.2339,
+   18.2339,
+   8.6012,
+   7.8
   ],
   "total": 5,
   "truncated": false
@@ -1340,7 +1340,7 @@
   ],
   "note": "",
   "scores": [
-   12.2642
+   12.2651
   ],
   "total": 1,
   "truncated": false
@@ -1355,10 +1355,10 @@
   ],
   "note": "",
   "scores": [
-   14.1945,
-   11.9686,
-   6.1945,
-   5.9445
+   14.1954,
+   11.9694,
+   6.1954,
+   5.9454
   ],
   "total": 4,
   "truncated": false
@@ -1391,16 +1391,16 @@
   ],
   "note": "Showing 10 of 21 matches. Refine the query to narrow it down.",
   "scores": [
-   29.77,
-   25.1042,
-   9.1273,
-   9.1273,
-   9.0741,
-   9.0741,
-   9.0741,
-   7.8241,
-   7.8241,
-   7.8241
+   29.7118,
+   25.0452,
+   9.1032,
+   9.1032,
+   9.05,
+   9.05,
+   9.05,
+   7.8,
+   7.8,
+   7.8
   ],
   "total": 21,
   "truncated": true
@@ -1421,16 +1421,16 @@
   ],
   "note": "Showing 10 of 32 matches. Refine the query to narrow it down.",
   "scores": [
-   20.7426,
-   20.6284,
-   18.1412,
-   18.1412,
-   16.7431,
-   15.1604,
-   15.1604,
-   15.1604,
-   15.1604,
-   15.1604
+   20.7459,
+   20.6325,
+   18.1449,
+   18.1449,
+   16.7451,
+   15.1636,
+   15.1636,
+   15.1636,
+   15.1636,
+   15.1636
   ],
   "total": 75,
   "truncated": true
@@ -1447,12 +1447,12 @@
   ],
   "note": "",
   "scores": [
-   6.8785,
-   6.6285,
-   6.6285,
-   6.6285,
-   4.8338,
-   4.8338
+   6.8802,
+   6.6302,
+   6.6302,
+   6.6302,
+   4.835,
+   4.835
   ],
   "total": 6,
   "truncated": false
@@ -1483,12 +1483,12 @@
   "scores": [
    25.25,
    25.0,
-   18.8155,
-   18.8155,
-   15.425,
-   15.425,
-   12.0463,
-   10.3812,
+   18.8198,
+   18.8198,
+   15.4258,
+   15.4258,
+   12.0468,
+   10.3834,
    10.25,
    10.0
   ],
@@ -1506,11 +1506,11 @@
   ],
   "note": "",
   "scores": [
-   20.6663,
-   10.3743,
-   8.9221,
-   8.8743,
-   7.6327
+   20.6689,
+   10.3761,
+   8.923,
+   8.8761,
+   7.6099
   ],
   "total": 5,
   "truncated": false

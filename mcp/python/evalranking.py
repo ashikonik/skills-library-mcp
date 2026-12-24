@@ -135,6 +135,8 @@ POSITIVE = [
     ('regenerate the lockfile', 'dependency-lockfile-custodian', []),
     ('install a package', 'dependency-lockfile-custodian', []),
     ('add a dependency to package.json', 'dependency-lockfile-custodian', []),
+    ('plan verification', 'verification-planner', []),
+    ('build a verification plan', 'verification-planner', []),
 ]
 
 # (query, a skill that must NOT appear, or None for "nothing at all")

@@ -14475,6 +14475,21 @@
     "verdict": "redistributable"
   },
   {
+    "container": "this-library",
+    "held_aside": false,
+    "kind": "skill",
+    "license": "MIT",
+    "license_source": "own work",
+    "name": "verification-planner",
+    "owner": "This library (hand-authored)",
+    "path": "skills/verification-planner/",
+    "reason": "",
+    "repository": null,
+    "source": "this-library",
+    "url": null,
+    "verdict": "redistributable"
+  },
+  {
     "container": "local-project:content-creation-mcp",
     "held_aside": false,
     "kind": "skill",

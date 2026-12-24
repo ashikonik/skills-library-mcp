@@ -71,6 +71,11 @@ TASKS = [
     ('Run end-to-end tests', ['e2e-testing', 'browser-qa', 'run-e2e-tests', 'agent-browser-verify'],
      ['e2e-runner'],
      '`agent-browser-verify` does a quick visual gut-check after a dev server starts.'),
+    ('Plan verification / build a verification plan',
+     ['verification-planner', 'verification-before-completion', 'verification-loop'],
+     [],
+     '`verification-planner` detects the stack and maps it to verification layers resolved '
+     'to the tools, skills, agents and MCP servers available in this environment.'),
     ('Ship to production', ['deployment-patterns', 'deployments-cicd', 'finishing-a-development-branch'],
      ['deployment-expert'],
      '`deployment-expert` covers preview URLs, promotions, rollbacks, env vars, domains.'),

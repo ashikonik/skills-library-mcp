@@ -12,7 +12,7 @@ away from what actually shipped.
 
 | | |
 |---|---:|
-| Published entries | 1156 |
+| Published entries | 1157 |
 | Distinct authors and organisations | 57 |
 
 ## By author
@@ -41,9 +41,9 @@ away from what actually shipped.
 | Cloudflare | 9 | MIT | [plugins](https://github.com/openai/plugins) |
 | Moody's | 9 | MIT | [plugins](https://github.com/openai/plugins) |
 | Prisma (prisma/prisma) | 9 | MIT | [prisma](https://github.com/prisma/prisma) |
+| This library (hand-authored) *(some under terms)* | 9 | Apache-2.0, MIT | — |
 | Boltz | 8 | MIT | [boltz-api-skills](https://github.com/boltz-bio/boltz-api-skills) |
 | Datasite | 8 | MIT | [plugins](https://github.com/openai/plugins) |
-| This library (hand-authored) *(some under terms)* | 8 | Apache-2.0, MIT | — |
 | Dietrich Gebert | 6 | MIT | [ponytail](https://github.com/dietrichgebert/ponytail) |
 | Atlassian | 5 | MIT | [plugins](https://github.com/openai/plugins) |
 | Deepnote | 5 | Apache-2.0 | [deepnote](https://github.com/openai/plugins/tree/main/plugins/deepnote) |
@@ -1565,6 +1565,7 @@ summarise it; this is the attribution itself.
 | `verification` | skill | Vercel Labs | Apache-2.0 | [vercel-plugin](https://github.com/vercel/vercel-plugin) |
 | `verification-before-completion` | skill | Jesse Vincent | MIT | [superpowers](https://github.com/obra/superpowers) |
 | `verification-loop` | skill | Affaan Mustafa (affaan-m/ECC) | MIT | [ECC](https://github.com/affaan-m/ECC) |
+| `verification-planner` | skill | This library (hand-authored) | MIT | This library (hand-authored) |
 | `video-background-removal` | skill | Local project: content-creation-mcp | MIT | Local project: content-creation-mcp |
 | `video-editing` | skill | Affaan Mustafa (affaan-m/ECC) | MIT | [ECC](https://github.com/affaan-m/ECC) |
 | `video-translation-dubbing` | skill | Local project: content-creation-mcp | MIT | Local project: content-creation-mcp |

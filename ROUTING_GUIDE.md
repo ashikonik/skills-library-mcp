@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Skills | **1032** — instructions, playbooks and reference material the model follows |
+| Skills | **1028** — instructions, playbooks and reference material the model follows |
 | Agents | **115** — specialised sub-agents invoked for one bounded role |
 | Held aside | 14 pipeline-internal agents (see `agents/_agent-specific/`) |
 | Inventory | `SKILLS_AND_AGENTS_REPORT.md` — full census with sources |
@@ -70,6 +70,7 @@ Find your task type. Read across for the recommended skill and agent.
 | **Write tests** | `tdd-workflow`, `test-driven-development`, `python-testing`, `golang-testing`, `springboot-tdd`, `django-tdd`, `laravel-tdd`, `quarkus-tdd`, `cpp-testing`, `csharp-testing`, `dart-flutter-patterns`, `react-testing` | `tdd-guide`, `pr-test-analyzer` | `tdd-guide` enforces write-tests-first and 80%+ coverage. |
 | **Fix flaky / failing tests** | `debug-failing-test`, `test-triage`, `e2e-testing` | `pr-test-analyzer`, `e2e-runner` | `e2e-runner` quarantines flaky tests and uploads artifacts. |
 | **Run end-to-end tests** | `e2e-testing`, `browser-qa`, `run-e2e-tests`, `agent-browser-verify` | `e2e-runner` | `agent-browser-verify` does a quick visual gut-check after a dev server starts. |
+| **Plan verification / build a verification plan** | `verification-planner`, `verification-before-completion`, `verification-loop` | — | `verification-planner` detects the stack and maps it to verification layers resolved to the tools, skills, agents and MCP servers available in this environment. |
 | **Ship to production** | `deployment-patterns`, `deployments-cicd`, `finishing-a-development-branch` | `deployment-expert` | `deployment-expert` covers preview URLs, promotions, rollbacks, env vars, domains. |
 | **Set up CI/CD** | `deployments-cicd`, `expo-cicd-workflows`, `circleci-config` | `deployment-expert` | Pick the vendor skill — CircleCI, Expo, Render, Netlify, Vercel all have one. |
 | **Containerise** | `docker-patterns` | — | Skill only. |
@@ -110,7 +111,7 @@ Find your task type. Read across for the recommended skill and agent.
 | **Improve accessibility** | `accessibility`, `frontend-a11y`, `accessibility-and-inclusive-visualization` | `a11y-architect` |  |
 | **Manage CI quality gates** | `run-pre-commit-checks`, `run-smoke-tests`, `run-integration-tests` | `code-reviewer` | The VS Code Python extension ships several run-* skills worth reusing. |
 | **Use git properly** | `git-workflow`, `using-git-worktrees`, `finishing-a-development-branch`, `github-ops`, `gh-fix-ci`, `gh-address-comments`, `permissioned-github` | — |  |
-| **Change a dependency** | — | `dependency-lockfile-custodian` | No skill covers dependency hygiene. The custodian edits the manifest, regenerates the lockfile, and reports a manifest/lockfile mismatch as a failure. |
+| **Change a package dependency / upgrade a package dependency / install a package** | — | `dependency-lockfile-custodian` | No skill covers dependency hygiene. The custodian edits the manifest, regenerates the lockfile, and reports a manifest/lockfile mismatch as a failure. |
 | **Handle a PR** | `requesting-code-review`, `receiving-code-review` | `pr-test-analyzer`, `code-reviewer` |  |
 | **Work with a monorepo** | `turborepo`, `turbopack`, `workspace-surface-audit` | — |  |
 | **Do ML / MLOps** | `mle-workflow`, `pytorch-patterns`, `recsys-pipeline-architect`, `ml-adoption-playbook`, `foundation-models-on-device` | `mle-reviewer` | `mle-reviewer` covers data contracts, reproducibility, offline/online eval, monitoring. |
@@ -175,7 +176,7 @@ every change, not on request.
 
 ## 4. Skill Catalogue by Domain
 
-All 1032 skills, grouped. The **use when** column is condensed from each skill's own
+All 1028 skills, grouped. The **use when** column is condensed from each skill's own
 frontmatter description — read that file for the full text.
 
 ### 4.1 Core engineering practice — 31 skills
@@ -233,7 +234,7 @@ frontmatter description — read that file for the full text.
 | `twilio-messaging-webhooks` | Receive and respond to inbound messages and track outbound delivery status via Twilio webhooks — across SMS, MMS, WhatsApp, and... |
 | `twilio-sendgrid-webhooks` | Track email delivery and engagement via SendGrid Event Webhooks. Covers all 11 event types (delivery + engagement), webhook handler... |
 
-### 4.3 Testing & QA — 32 skills
+### 4.3 Testing & QA — 33 skills
 
 | Skill | Use when |
 |---|---|
@@ -268,6 +269,7 @@ frontmatter description — read that file for the full text.
 | `verification` | Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data →... |
 | `verification-before-completion` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification... |
 | `verification-loop` | A comprehensive verification system for Claude Code sessions. |
+| `verification-planner` | Builds a concrete, project-specific verification plan before a coding task is marked done — detects the project's stack and shape,... |
 | `windows-desktop-e2e` | E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation. |
 
 ### 4.4 Security — 29 skills
@@ -1025,7 +1027,7 @@ frontmatter description — read that file for the full text.
 | `video-upscale-interpolate` | Upscale video resolution and increase frame rate using local open-source tools — Real-ESRGAN, video2x, Waifu2x, and RIFE frame... |
 | `web-game-foundations` | Set browser-game architecture before implementation. Use when the user needs engine choice, simulation and render boundaries, input... |
 
-### 4.22 Skill & agent authoring — 34 skills
+### 4.22 Skill & agent authoring — 33 skills
 
 | Skill | Use when |
 |---|---|
@@ -1040,7 +1042,6 @@ frontmatter description — read that file for the full text.
 | `hook-development` | This skill should be used when the user asks to "create a hook", "add a PreToolUse/PostToolUse/Stop hook", "validate tool use",... |
 | `hookify-rules` | This skill should be used when the user asks to create a hookify rule, write a hook rule, configure hookify, add a hookify rule, or... |
 | `improve-skill` | Turn plugin-eval findings into a concrete rewrite brief for a Codex skill. Use when the user already evaluated a skill and now... |
-| `minimal-plugin-skill` | Minimal plugin skill fixture. Use when a test needs a valid plugin skill. |
 | `minimal-skill` | Minimal example skill for plugin-eval tests. Use when the user wants a compact demonstration of a well-structured skill. |
 | `pharmgkb-skill` | Submit compact PharmGKB API requests for genes, variants, clinical annotations, dosing guidelines, and search. Use when a user... |
 | `plugin` | How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks that install, enable and... |
@@ -1153,7 +1154,7 @@ frontmatter description — read that file for the full text.
 | `validation` | Use when Codex is already in the validation phase of a security scan or the user explicitly asks to determine whether one or more... |
 | `vulnerability-writeup` | Write up vulnerabilities from disclosure documents, rough notes, supplied findings, PoCs, source code, or Codex Security scan... |
 
-### 4.26 Frontend platforms & meta-frameworks — 64 skills
+### 4.26 Frontend platforms & meta-frameworks — 63 skills
 
 | Skill | Use when |
 |---|---|
@@ -1172,7 +1173,6 @@ frontmatter description — read that file for the full text.
 | `gsap` | GSAP animation reference for HyperFrames. Covers gsap.to(), from(), fromTo(), easing, stagger, defaults, timelines... |
 | `guidance-tracker` | Track management guidance accuracy over time for a given company |
 | `hermes-imports` | Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a Hermes workflow... |
-| `hisabkora-context` | Compact project summary for HisabKora (Bangla personal-finance tracker). Use when a new session asks "what is this project?", when... |
 | `hyperframes` | Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions... |
 | `hyperframes-cli` | HyperFrames CLI tool — hyperframes init, lint, inspect, preview, render, transcribe, tts, doctor, browser, info, upgrade,... |
 | `hyperframes-registry` | Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, installing a block... |
@@ -1222,14 +1222,13 @@ frontmatter description — read that file for the full text.
 | `x-api` | X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate... |
 | `yeet` | Publish local changes to GitHub by confirming scope, committing intentionally, pushing the branch, and opening a draft PR through... |
 
-### 4.27 Legacy, migration & cost — 11 skills
+### 4.27 Legacy, migration & cost — 10 skills
 
 | Skill | Use when |
 |---|---|
 | `cost-tracking` | Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. Use when the user asks... |
 | `cross-platform-paths` | Critical patterns for cross-platform path handling in this VS Code extension. Windows vs POSIX path bugs are the #1 source of... |
 | `ecc-tools-cost-audit` | Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, premium-model... |
-| `harvest-from-ecc` | Idempotent re-sync of agents, skills, and commands from the ECC repository into this project's .agents/ directory. Appends a line... |
 | `inherit-legacy-style` | Legacy-project style inheritance skill. Use when the user types /inherit-legacy-style, or when onboarding an AI coding agent onto a... |
 | `latency-critical-systems` | Use for latency-sensitive systems such as realtime dashboards, market data, streaming agents, execution gateways, queues, caches,... |
 | `runtime-cache` | Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with tag-based invalidation. Shared across Functions,... |
@@ -1348,12 +1347,10 @@ frontmatter description — read that file for the full text.
 | `marketplace` | Vercel Marketplace expert guidance — discovering, installing, and building integrations, auto-provisioned environment variables,... |
 | `payments` | Stripe payments integration guidance — native Vercel Marketplace setup, checkout sessions, webhook handling, subscription billing,... |
 
-### 4.34 ECC meta-guides & fixtures — 4 skills
+### 4.34 ECC meta-guides & fixtures — 2 skills
 
 | Skill | Use when |
 |---|---|
-| `alpha` | Alpha fixture skill. Use when plugin-eval tests need one of two bundled skills. |
-| `beta` | Beta fixture skill. Use when plugin-eval tests need the second bundled skill. |
 | `configure-ecc` | Interactive installer for Everything Claude Code — guides users through selecting and installing skills and rules to user-level or... |
 | `ecc-guide` | Guide users through ECC's current agents, skills, commands, hooks, rules, install profiles, and project onboarding by reading the... |
 
@@ -1595,7 +1592,7 @@ Each covers its language's idioms, security and performance. Most state *"MUST B
 |---|---|---|
 | `cinematic-video-editor` | Video editor for narrative and cinematic work — assembly, pacing, transitions, colour grading, sound design, and final delivery. Use for story edits,... | sonnet |
 | `comfyui-workflow-builder` | ComfyUI workflow builder — constructing graph JSON for image and video generation, wiring checkpoints, samplers, ControlNet, IP-Adapter, LoRAs, VAEs,... | sonnet |
-| `dependency-lockfile-custodian` | Adds, upgrades, or removes a dependency the way the ecosystem expects — edits package.json, pyproject.toml, Cargo.toml, or go.mod and regenerates... | sonnet |
+| `dependency-lockfile-custodian` | Add, upgrade, or remove a package dependency the way the ecosystem expects — edit package.json, pyproject.toml, Cargo.toml, or go.mod and regenerate... | sonnet |
 | `image-art-director` | Image art director for generating and refining AI images — prompt construction, model and checkpoint selection, style consistency across a set,... | sonnet |
 | `lip-sync-technician` | Lip-sync technician for driving mouth movement from a replacement audio track — MuseTalk, LatentSync, Wav2Lip, VideoRetalking, and SadTalker, with... | sonnet |
 | `media-pipeline-engineer` | Media pipeline engineer — building reproducible ffmpeg-based pipelines that ingest, transcode, normalise, caption, and deliver video and audio for... | sonnet |

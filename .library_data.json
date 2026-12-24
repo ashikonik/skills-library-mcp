@@ -11929,6 +11929,17 @@
   },
   {
    "copies": 1,
+   "desc": "Builds a concrete, project-specific verification plan before a coding task is marked done — detects the project's stack and shape, then maps it to the right verification layers (static checks, build, unit, integration, security, performance, acceptance-against-spec, docs) and resolves each layer to whatever tools, skills, subagents, or MCP servers actually exist in this environment. Use this any time you are about to say a task is complete, the user asks to \"verify\", \"test\", \"validate\", \"QA\", \"check my work\", or \"make sure this is right\", before writing a final test suite from scratch, or when asked to set up CI/verification for a repo. Works for any language, framework, or project type (library, service, app, infra, data pipeline, docs-only change) — it never assumes a fixed toolchain, it discovers one.",
+   "desc_source": "yaml",
+   "locale_only": false,
+   "name": "verification-planner",
+   "path": "skills/verification-planner/",
+   "rescued_from_tmp": false,
+   "source": "this-library",
+   "title": "Verification Planner"
+  },
+  {
+   "copies": 1,
    "desc": "Remove or replace backgrounds in video footage using local open-source tools — rembg with video support, MediaPipe Selfie Segmentation, Robust Video Matting, and FFmpeg chroma key — for green screen replacement, subject isolation, and compositing over new backgrounds. Use when the user wants to remove a video background, do green screen keying, cut out a subject from footage, or composite a person onto another background.",
    "desc_source": "yaml",
    "locale_only": false,
